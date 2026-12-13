@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "mood": "idle",
+ "last": null,
+ "counts": {
+  "hi": 0,
+  "pet": 0,
+  "tickle": 0,
+  "party": 0
+ },
+ "recent": []
+}

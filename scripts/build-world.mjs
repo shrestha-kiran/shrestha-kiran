@@ -1,25 +1,29 @@
 #!/usr/bin/env node
-// Draws the profile's island: one building per project. A building stands
-// when its site answers and becomes a dashed outline when it does not.
+// Draws the profile's island: worldofaiagent as a small world. A website goes
+// in, it becomes a business book, a presenter makes posts and they go out daily.
+// The island stands while worldofaiagent.com answers and fades to dashed
+// outlines when it does not.
 // Usage: node scripts/build-world.mjs [outDir]
-// Preview without the network: WORLD_OFFLINE=1 WORLD_UP=woaa,ireland node scripts/build-world.mjs out
+// Preview without the network: WORLD_OFFLINE=1 WORLD_UP=1 node scripts/build-world.mjs out
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const OUT = process.argv[2] ?? "dist";
+const SITE = "https://www.worldofaiagent.com";
 
+// Each building is one part of the product, named in the product's own words.
 const PROJECTS = [
-  { id: "woaa", name: "worldofaiagent", url: "https://www.worldofaiagent.com" },
-  { id: "ireland", name: "MyIrelandVacation", url: "https://www.myirelandvacation.com/" },
-  { id: "quant", name: "QuantAgent", url: "https://www.bookiebo.com/admin/dashboard" },
-  { id: "foundry", name: "Foundry OS", url: "https://foundry-os-beta.vercel.app" },
-  { id: "bite", name: "MindfulBite", url: "https://mindful-bite-seven.vercel.app" },
+  { id: "woaa", name: "worldofaiagent" },
+  { id: "ireland", name: "Your website" },
+  { id: "quant", name: "Business book" },
+  { id: "foundry", name: "AI presenter" },
+  { id: "bite", name: "Daily posts" },
 ];
 
-async function answers(p) {
-  if (process.env.WORLD_OFFLINE) return (process.env.WORLD_UP ?? "").split(",").includes(p.id);
+async function answers() {
+  if (process.env.WORLD_OFFLINE) return Boolean(process.env.WORLD_UP);
   try {
-    const res = await fetch(p.url, { redirect: "follow", signal: AbortSignal.timeout(10_000) });
+    const res = await fetch(SITE, { redirect: "follow", signal: AbortSignal.timeout(10_000) });
     return res.status < 400;
   } catch {
     return false;
@@ -183,13 +187,14 @@ function label(p, up, c) {
   const [x0, y] = P(cx, cy, b.top + 0.8);
   const x = x0 + (b.dx ?? 0);
   const [, y2] = P(cx, cy, up ? b.top : b.z1);
-  const w = p.name.length * 7.7 + 34;
-  const dot = up
+  const live = p.id === "woaa";
+  const w = p.name.length * 7.7 + (live ? 34 : 22);
+  const dot = !live ? "" : up
     ? `<circle cx="${x - w / 2 + 13}" cy="${y}" r="4" fill="${c.up}"/>`
     : `<circle cx="${x - w / 2 + 13}" cy="${y}" r="3.5" fill="none" stroke="${c.ghost}" stroke-width="1.5"/>`;
   return `<line x1="${x}" y1="${y + 12}" x2="${x0}" y2="${y2}" stroke="${c.pillStroke}" stroke-width="1.2" opacity="0.7"/>` +
     `<rect x="${x - w / 2}" y="${y - 12}" width="${w}" height="24" rx="12" fill="${c.pill}" stroke="${c.pillStroke}" stroke-width="1.2"/>` + dot +
-    `<text x="${x + 8}" y="${y + 4.5}" text-anchor="middle" font-size="13.5" font-weight="600" fill="${up ? c.ink : c.sub}">${p.name}</text>`;
+    `<text x="${x + (live ? 8 : 0)}" y="${y + 4.5}" text-anchor="middle" font-size="13.5" font-weight="600" fill="${up ? c.ink : c.sub}">${p.name}</text>`;
 }
 
 function agent(id, n, c) {
@@ -223,8 +228,7 @@ function draw(theme, status, stamp) {
     ...TREES.map((t) => ({ k: t[0] + t[1], s: tree(t, c) })),
   ].sort((a, b) => a.k - b.k);
   const agents = PROJECTS.filter((p) => ROUTES[p.id] && up(p.id) && up("woaa")).map((p, n) => agent(p.id, n, c)).join("");
-  const lit = PROJECTS.filter((p) => up(p.id)).length;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="An island with one building per project. ${lit} of ${PROJECTS.length} sites are answering.">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="worldofaiagent drawn as a floating island: your website, the business book, an AI presenter and daily posts around a central tower.">
 <style>
 text{font-family:ui-rounded,'SF Pro Rounded','Nunito','Segoe UI',system-ui,-apple-system,sans-serif}
 .float{animation:bob 7s ease-in-out infinite alternate}
@@ -251,12 +255,13 @@ ${agents}
 ${things.filter((t) => t.k >= FRONT).map((t) => t.s).join("\n")}
 ${PROJECTS.map((p) => label(p, up(p.id), c)).join("\n")}
 </g>
-<text x="${W / 2}" y="${H - 14}" text-anchor="middle" font-size="13" fill="${c.sub}">${lit} of ${PROJECTS.length} sites answering, checked ${stamp} UTC</text>
+<text x="${W / 2}" y="${H - 14}" text-anchor="middle" font-size="13" fill="${c.sub}">worldofaiagent.com ${status.woaa ? "is answering" : "is not answering"}, checked ${stamp} UTC</text>
 </svg>
 `;
 }
 
-const status = Object.fromEntries(await Promise.all(PROJECTS.map(async (p) => [p.id, await answers(p)])));
+const live = await answers();
+const status = Object.fromEntries(PROJECTS.map((p) => [p.id, live]));
 const stamp = new Date().toISOString().slice(0, 16).replace("T", " ");
 mkdirSync(OUT, { recursive: true });
 for (const theme of ["light", "dark"]) writeFileSync(join(OUT, `world-${theme}.svg`), draw(theme, status, stamp));

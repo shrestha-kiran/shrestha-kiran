@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "assets" / "src"
 W, H, T = 1280, 760, 18.0
-COLS, ROWS, CELL = 18, 12, 200          # sprite sheet layout
+COLS, ROWS, CELL = 30, 18, 176          # sprite sheet layout
 KX, KY, KSIZE = 640, 322, 348           # where Kocco stands and how big
 
 INK, SOFT, MUTED, BLUE, NIGHT = "#F4F6FB", "#B9C2D6", "#8E99B3", "#7FA8FF", "#070B14"

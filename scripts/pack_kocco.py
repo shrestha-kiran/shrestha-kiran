@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Packs recorded Kocco frames (PNG, transparent) into what the profile uses.
 
-  python3 scripts/pack_kocco.py sheet <frames dir> assets/src/kocco-film.webp 18 240
+  python3 scripts/pack_kocco.py sheet <frames dir> assets/src/kocco-film.webp 30 176
   python3 scripts/pack_kocco.py loop  <frames dir> assets/kocco-wave.webp 16 260
 """
 import sys
@@ -28,7 +28,7 @@ if mode == "sheet":
     sheet = Image.new("RGBA", (cols * size, rows * size), (0, 0, 0, 0))
     for i, frame in enumerate(frames):
         sheet.paste(frame, ((i % cols) * size, (i // cols) * size))
-    sheet.save(out, "WEBP", quality=58, alpha_quality=70, method=6)
+    sheet.save(out, "WEBP", quality=46, alpha_quality=60, method=4)
     print(out, len(frames), "frames", f"{cols}x{rows}", f"{out.stat().st_size / 1e6:.2f} MB")
 else:
     fps = a

@@ -1,28 +1,26 @@
-<table align="center">
-  <tr>
-    <td valign="middle"><img src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/main/assets/board-header.svg" alt="Kiran Shrestha" height="70"/></td>
-    <td valign="middle">&nbsp;&nbsp;<a href="https://linkedin.com/in/thekiranstha"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=0A66C2"/></a></td>
-  </tr>
-</table>
-
-<p align="center"><sub>AI AGENT BUILDER &nbsp;&#183;&nbsp; NOW BOARDING</sub></p>
+<h1 align="center">Kiran Shrestha</h1>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/agent-status.svg" alt="departures board: live status of Kiran's projects, health-checked every 30 minutes" width="680"/>
+I build AI agents that do the marketing for small businesses.<br/>
+This island is everything I have running. It redraws itself every 30 minutes.
 </p>
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/github-contribution-grid-snake.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/world-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/world-light.svg" />
+  <img alt="A floating island with one building per project. A building stands when its site answers and turns into a dashed outline when it does not." src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/world-light.svg" width="100%"/>
 </picture>
 </p>
 
+<p align="center"><sub>Each building is a project. It stands while its site answers and fades to an outline when it does not. The small red figures are agents walking out from the tower to every site that is open.</sub></p>
+
+| On the island | What it is |
+| --- | --- |
+| [worldofaiagent](https://www.worldofaiagent.com), the tower | Share your website, check your business book, and posts go out daily with a disclosed AI presenter. Each post cites a source. |
+| [MyIrelandVacation](https://www.myirelandvacation.com/), the cottage | An interactive exploration of Ireland. |
+| QuantAgent, Foundry OS and MindfulBite | The other three plots on the map. |
+
 <p align="center">
-<a href="https://www.worldofaiagent.com"><img src="https://img.shields.io/badge/open-worldofaiagent-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://www.bookiebo.com/admin/dashboard"><img src="https://img.shields.io/badge/open-quantagent-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://www.myirelandvacation.com/"><img src="https://img.shields.io/badge/open-myirelandvacation-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://foundry-os-beta.vercel.app"><img src="https://img.shields.io/badge/open-foundryos-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://mindful-bite-seven.vercel.app"><img src="https://img.shields.io/badge/open-mindfulbite-FFB627?style=flat-square&labelColor=000000"/></a>
+Say hello on <a href="https://linkedin.com/in/thekiranstha">LinkedIn</a>.
 </p>

@@ -25,7 +25,7 @@ I'm the founder of <b>woaa</b>, the World of AI Agent. A business gives it a web
 <h3 align="center">Kocco lives here. Go on, poke it.</h3>
 
 <p align="center">
-<a href="https://www.worldofaiagent.com"><img src="assets/kocco-idle.svg" width="30%" alt="Kocco, a small blue 3D robot, right now."/></a> <a href="https://www.worldofaiagent.com"><img src="assets/status.svg?v=1" width="66%" alt="Kocco is awake and bored. Nobody has poked it for a while. Go on. So far: 0 hellos, 0 pets, 0 tickles, 0 parties."/></a>
+<a href="https://www.worldofaiagent.com"><img src="assets/kocco-wave.svg" width="30%" alt="Kocco, a small blue 3D robot, right now."/></a> <a href="https://www.worldofaiagent.com"><img src="assets/status.svg?v=2" width="66%" alt="Kocco says hi back. @shrestha-kiran said hi. So far: 1 hellos, 0 pets, 0 tickles, 0 parties."/></a>
 </p>
 
 <p align="center">

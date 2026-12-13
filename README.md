@@ -20,20 +20,3 @@ I'm the founder of <b>woaa</b>, the World of AI Agent. A business gives it a web
 <br/>
 <sub>Three days free. No card needed.</sub>
 </p>
-
-<!-- kocco:start -->
-<h3 align="center">Kocco lives here. Go on, poke it.</h3>
-
-<p align="center">
-<a href="https://www.worldofaiagent.com"><img src="assets/kocco-wave.svg" width="30%" alt="Kocco, a small blue 3D robot, right now."/></a> <a href="https://www.worldofaiagent.com"><img src="assets/status.svg?v=2" width="66%" alt="Kocco says hi back. @shrestha-kiran said hi. So far: 1 hellos, 0 pets, 0 tickles, 0 parties."/></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/shrestha-kiran/shrestha-kiran/issues/new?title=kocco%7Chi&body=Just+press+%22Submit+new+issue%22.+Kocco+reacts+on+the+profile+within+a+minute."><b>Say hi</b></a>
-&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/shrestha-kiran/shrestha-kiran/issues/new?title=kocco%7Cpet&body=Just+press+%22Submit+new+issue%22.+Kocco+reacts+on+the+profile+within+a+minute."><b>Pet it</b></a>
-&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/shrestha-kiran/shrestha-kiran/issues/new?title=kocco%7Ctickle&body=Just+press+%22Submit+new+issue%22.+Kocco+reacts+on+the+profile+within+a+minute."><b>Tickle it</b></a>
-&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://github.com/shrestha-kiran/shrestha-kiran/issues/new?title=kocco%7Cparty&body=Just+press+%22Submit+new+issue%22.+Kocco+reacts+on+the+profile+within+a+minute."><b>Throw a party</b></a>
-<br/>
-<sub>Each one opens a ready-made issue. Press Submit and Kocco reacts here within a minute. It sleeps at night.</sub>
-</p>
-<!-- kocco:end -->

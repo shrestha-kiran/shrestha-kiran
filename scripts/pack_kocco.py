@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Packs recorded Kocco frames (PNG, transparent) into what the profile uses.
+"""Packs recorded Kocco frames (PNG, transparent) into the sprite sheets the film plays.
 
-  python3 scripts/pack_kocco.py sheet <frames dir> assets/src/kocco-film.webp 30 176
-  python3 scripts/pack_kocco.py strip <frames dir> assets/src/mood-pet.webp 90 160
+  python3 scripts/pack_kocco.py <frames dir> assets/src/kocco-film 18 216 180
+
+writes kocco-film-0.webp, kocco-film-1.webp ... each holding 180 frames, 18 to a row,
+216 px a frame. Several sheets keep each image small enough for phones to decode.
 """
 import sys
 from pathlib import Path
@@ -20,22 +22,14 @@ def soften(frame, size):
     return frame
 
 
-mode, frames_dir, out, a, b = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5])
+frames_dir, prefix = Path(sys.argv[1]), sys.argv[2]
+cols, size, per = int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5])
 paths = sorted(frames_dir.glob("*.png"))
-frames = [soften(Image.open(p), b) for p in (paths[-a:] if mode == "strip" else paths)]
-if mode == "sheet":
-    cols, size = a, b
-    rows = -(-len(frames) // cols)
-    sheet = Image.new("RGBA", (cols * size, rows * size), (0, 0, 0, 0))
+for n in range(0, len(paths), per):
+    frames = [soften(Image.open(p), size) for p in paths[n:n + per]]
+    sheet = Image.new("RGBA", (cols * size, -(-len(frames) // cols) * size), (0, 0, 0, 0))
     for i, frame in enumerate(frames):
         sheet.paste(frame, ((i % cols) * size, (i // cols) * size))
-    sheet.save(out, "WEBP", quality=46, alpha_quality=60, method=4)
-    print(out, len(frames), "frames", f"{cols}x{rows}", f"{out.stat().st_size / 1e6:.2f} MB")
-else:
-    count, size = a, b                      # one row of the last `count` frames, for the mood cards
-    frames = frames[-count:]
-    strip = Image.new("RGBA", (count * size, size), (0, 0, 0, 0))
-    for i, frame in enumerate(frames):
-        strip.paste(frame, (i * size, 0))
-    strip.save(out, "WEBP", quality=50, alpha_quality=60, method=4)
-    print(out, len(frames), "frames", f"{out.stat().st_size / 1e6:.2f} MB")
+    out = Path(f"{prefix}-{n // per}.webp")
+    sheet.save(out, "WEBP", quality=36, alpha_quality=50, method=4)
+    print(out, len(frames), "frames", sheet.size, f"{out.stat().st_size / 1e6:.2f} MB")

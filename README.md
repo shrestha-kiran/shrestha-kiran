@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.worldofaiagent.com"><img src="assets/hero.svg" alt="woaa.social. Your website in, your marketing out. Kocco, a small blue robot, with example posts circling it." width="100%"/></a>
+<a href="https://www.worldofaiagent.com"><img src="assets/film.svg" alt="A short film. Kocco, a small blue 3D robot, waves, reads a bakery's website into a business book, then sends out a set of posts. Your website in, your marketing out." width="100%"/></a>
 </p>
 
 <p align="center">
@@ -11,24 +11,55 @@
 <sub>Three days free. No card needed.</sub>
 </p>
 
-### I'm Kiran. I build woaa.social, AI marketing for small businesses.
+<h3 align="center">That was Kocco. Go on, it doesn't bite.</h3>
 
-A shop owner shares one link. Kocco reads the website, then makes and publishes the videos, photos and posts every day, with the shop's own AI influencer if they want one.
+<p align="center"><sub>Click one. Kocco answers.</sub></p>
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>1. Your website in.</b><br/>Share one link. Kocco reads your pages and every other source it can find about you.</td>
-<td width="33%" valign="top"><b>2. A business book you check once.</b><br/>Facts with their sources. Correct anything at signup, before it becomes content.</td>
-<td width="33%" valign="top"><b>3. Posts out, every day.</b><br/>Videos, photos, carousels and text, written from the book, checked, and published on schedule.</td>
+<td width="33%" align="center" valign="top">
+<details><summary><b>Say hi</b></summary>
+<br/><img src="assets/kocco-wave.webp" alt="Kocco waves, with a small Hi above its halo." width="200"/><br/>
+<sub>“Hi! I’m Kocco.”</sub>
+</details>
+</td>
+<td width="33%" align="center" valign="top">
+<details><summary><b>Pet it</b></summary>
+<br/><img src="assets/kocco-pet.webp" alt="Kocco wriggles happily with a heart above its halo." width="200"/><br/>
+<sub>“Again. Again.”</sub>
+</details>
+</td>
+<td width="33%" align="center" valign="top">
+<details><summary><b>Tickle it</b></summary>
+<br/><img src="assets/kocco-tickle.webp" alt="Kocco shakes with laughter." width="200"/><br/>
+<sub>“Stop. No, don’t stop.”</sub>
+</details>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<details><summary><b>Give it a website</b></summary>
+<br/><img src="assets/kocco-reading.webp" alt="Kocco reads, with three dots above its halo." width="200"/><br/>
+<sub>“I read websites for fun.”</sub>
+</details>
+</td>
+<td align="center" valign="top">
+<details><summary><b>Tell it the posts went out</b></summary>
+<br/><img src="assets/kocco-party.webp" alt="Kocco spins in celebration with a tick above its halo." width="200"/><br/>
+<sub>“A month of posts. Done.”</sub>
+</details>
+</td>
+<td align="center" valign="top">
+<details><summary><b>Tell it it's late</b></summary>
+<br/><img src="assets/kocco-sleepy.webp" alt="Kocco dozes off." width="200"/><br/>
+<sub>“Five more minutes.”</sub>
+</details>
+</td>
 </tr>
 </table>
 
-<p align="center">
-<a href="https://www.worldofaiagent.com"><img src="assets/feed.svg" alt="Five example posts for a made-up bakery: a video, two images, a carousel and a text post." width="100%"/></a>
-</p>
-
-<p align="center"><sub>Example posts for Ridgeview Kitchen, a made-up bakery. Every post is written from a fact in the business book.</sub></p>
+<p align="center"><sub>This is a recording. The real Kocco is live in 3D on <a href="https://www.worldofaiagent.com">worldofaiagent.com</a>, where it follows your cursor and reacts when you poke it.</sub></p>
 
 <p align="center">
-Want to talk? Find me on <a href="https://linkedin.com/in/thekiranstha">LinkedIn</a>.
+I'm Kiran. I build <a href="https://www.worldofaiagent.com">woaa.social</a>, AI marketing for small businesses. Find me on <a href="https://linkedin.com/in/thekiranstha">LinkedIn</a>.
 </p>

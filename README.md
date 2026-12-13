@@ -1,28 +1,27 @@
-<table align="center">
-  <tr>
-    <td valign="middle"><img src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/main/assets/board-header.svg" alt="Kiran Shrestha" height="70"/></td>
-    <td valign="middle">&nbsp;&nbsp;<a href="https://linkedin.com/in/thekiranstha"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=0A66C2"/></a></td>
-  </tr>
-</table>
-
-<p align="center"><sub>AI AGENT BUILDER &nbsp;&#183;&nbsp; NOW BOARDING</sub></p>
+<h1 align="center">Kiran Shrestha</h1>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/agent-status.svg" alt="departures board: live status of Kiran's projects, health-checked every 30 minutes" width="680"/>
+I build <a href="https://www.worldofaiagent.com">worldofaiagent</a>: AI marketing for small businesses.<br/>
+Share your website, check your business book, and posts go out daily with a disclosed AI presenter.
 </p>
 
 <p align="center">
+<a href="https://www.worldofaiagent.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/github-contribution-grid-snake.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/world-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/world-light.svg" />
+  <img alt="worldofaiagent drawn as a floating island: your website, the business book, an AI presenter and daily posts around a central tower, with small agents walking between them." src="https://raw.githubusercontent.com/shrestha-kiran/shrestha-kiran/output/world-light.svg" width="100%"/>
 </picture>
+</a>
 </p>
 
+<p align="center"><sub>The island is the product. Your website goes in, it becomes a business book, a presenter makes the posts and they go out every day. It is redrawn every 30 minutes and stands for as long as the site is up.</sub></p>
+
 <p align="center">
-<a href="https://www.worldofaiagent.com"><img src="https://img.shields.io/badge/open-worldofaiagent-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://www.bookiebo.com/admin/dashboard"><img src="https://img.shields.io/badge/open-quantagent-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://www.myirelandvacation.com/"><img src="https://img.shields.io/badge/open-myirelandvacation-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://foundry-os-beta.vercel.app"><img src="https://img.shields.io/badge/open-foundryos-FFB627?style=flat-square&labelColor=000000"/></a>
-<a href="https://mindful-bite-seven.vercel.app"><img src="https://img.shields.io/badge/open-mindfulbite-FFB627?style=flat-square&labelColor=000000"/></a>
+<a href="https://www.worldofaiagent.com"><b>Visit worldofaiagent.com</b></a>
 </p>
+
+<p align="center"><sub>
+Also made: <a href="https://github.com/shrestha-kiran/better-prompt">Better Prompt</a>, a Chrome extension that turns a short question into a detailed prompt.<br/>
+Say hello on <a href="https://linkedin.com/in/thekiranstha">LinkedIn</a>.
+</sub></p>

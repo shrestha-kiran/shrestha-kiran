@@ -1,0 +1,60 @@
+# Keeps the live Kocco on the profile up to date.
+# A visitor opens an issue titled "kocco|<action>"; every hour Kocco may fall asleep or wake.
+name: Kocco
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: kocco
+  cancel-in-progress: false
+
+jobs:
+  live:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'kocco|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Update Kocco
+        id: kocco
+        env:
+          EVENT: ${{ github.event_name }}
+          TITLE: ${{ github.event.issue.title }}
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          if [ "$EVENT" = "issues" ]; then
+            reply=$(python3 scripts/kocco_live.py act "${TITLE#kocco|}" "$LOGIN")
+          else
+            reply=$(python3 scripts/kocco_live.py tick)
+          fi
+          echo "$reply"
+          echo "reply=$reply" >> "$GITHUB_OUTPUT"
+
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/status.svg data/kocco.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Kocco: update the live card"
+          git push
+
+      - name: Answer and close the issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPLY: ${{ steps.kocco.outputs.reply }}
+        run: |
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "$REPLY"
